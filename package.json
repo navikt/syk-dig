@@ -93,7 +93,7 @@
         "lint-staged": "^17.6.0",
         "next-router-mock": "^1.0.5",
         "nock": "^15.0.5",
-        "oxfmt": "^0.74.0",
+        "oxfmt": "^0.80.0",
         "oxlint": "^1.89.0",
         "oxlint-tsgolint": "^7.0.2005",
         "postcss": "^8.5.31",
