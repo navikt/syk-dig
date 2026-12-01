@@ -64,12 +64,12 @@
         "zod": "^4.6.7"
     },
     "devDependencies": {
-        "@graphql-codegen/add": "^7.1.1",
-        "@graphql-codegen/cli": "^7.4.6",
-        "@graphql-codegen/fragment-matcher": "^7.1.1",
-        "@graphql-codegen/typed-document-node": "^7.2.0",
-        "@graphql-codegen/typescript-operations": "^6.2.0",
-        "@graphql-codegen/typescript-resolvers": "^6.1.1",
+        "@graphql-codegen/add": "^8.0.0",
+        "@graphql-codegen/cli": "^8.0.0",
+        "@graphql-codegen/fragment-matcher": "^8.0.0",
+        "@graphql-codegen/typed-document-node": "^8.0.0",
+        "@graphql-codegen/typescript-operations": "^7.0.3",
+        "@graphql-codegen/typescript-resolvers": "^7.0.1",
         "@hookform/devtools": "^4.4.0",
         "@navikt/ds-tailwind": "^8.20.1",
         "@navikt/tsm-oxfmt": "^0.0.11",
