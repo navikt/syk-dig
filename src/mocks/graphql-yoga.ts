@@ -1,7 +1,8 @@
+import { PinoLogWriter } from '@graphql-hive/logger/writers/pino'
 import { addResolversToSchema } from '@graphql-tools/schema'
 import { logger } from '@navikt/next-logger'
 import { buildClientSchema, IntrospectionQuery } from 'graphql'
-import { createYoga } from 'graphql-yoga'
+import { createYoga, Logger } from 'graphql-yoga'
 
 import introspection from '../../schema.json'
 
@@ -20,7 +21,7 @@ export function createMockGraphQLHandler(): (request: Request, ctx: NextContext)
 
     const { handleRequest } = createYoga<NextContext>({
         schema,
-        logging: logger,
+        logging: new Logger({ writers: [new PinoLogWriter(logger)], level: 'warn' }),
         graphqlEndpoint: '/api/graphql-mock',
         fetchAPI: { Response },
     })
