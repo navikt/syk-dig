@@ -22,6 +22,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: navikt/tsm-workflows/actions/yarn@main
         with:
+          node: '26'
           READER_TOKEN: ${{ secrets.READER_TOKEN }}
       - run: yarn next typegen
       - run: yarn lint
@@ -34,7 +35,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: navikt/tsm-workflows/actions/next/build@main
+      - uses: navikt/tsm-workflows/actions/yarn@main
+        with:
+          node: '26'
+          READER_TOKEN: ${{ secrets.READER_TOKEN }}
+      - uses: navikt/tsm-workflows/actions/next@main
         id: next-build
         with:
           app: ${{ env.APP }}
@@ -51,7 +56,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: navikt/tsm-workflows/actions/next/build@main
+      - uses: navikt/tsm-workflows/actions/yarn@main
+        with:
+          node: '26'
+          READER_TOKEN: ${{ secrets.READER_TOKEN }}
+      - uses: navikt/tsm-workflows/actions/next@main
         id: next-build
         with:
           app: ${{ env.APP }}
@@ -68,7 +77,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - uses: navikt/tsm-workflows/actions/next/build@main
+      - uses: navikt/tsm-workflows/actions/yarn@main
+        with:
+          node: '26'
+          READER_TOKEN: ${{ secrets.READER_TOKEN }}
+      - uses: navikt/tsm-workflows/actions/next@main
         id: next-build
         with:
           app: ${{ env.APP }}
@@ -166,6 +179,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
+      - uses: navikt/tsm-workflows/actions/yarn@main
+        with:
+          node: '26'
+          READER_TOKEN: ${{ secrets.READER_TOKEN }}
       - uses: navikt/tsm-workflows/actions/playwright/build@main
         id: playwright-build
         with:
@@ -190,6 +207,7 @@ jobs:
       - uses: actions/checkout@v7
       - uses: navikt/tsm-workflows/actions/yarn@main
         with:
+          node: '26'
           READER_TOKEN: ${{ secrets.READER_TOKEN }}
       - uses: navikt/tsm-workflows/actions/playwright/run@main
         with:
